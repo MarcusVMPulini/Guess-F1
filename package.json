@@ -1,0 +1,15 @@
+{
+  "name": "guess-f1",
+  "version": "1.0.0",
+  "description": "Um jogo de adivinhação da Formula 1",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "dotenv": "^16.3.1"
+  }
+}
